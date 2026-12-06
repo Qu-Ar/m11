@@ -6,7 +6,7 @@ CHAT_ID =
 
 def send_lead_to_telegram(name, phone, car_model):
     text = (
-        f"<b>🚗 Новая заявка на тест-драйв</b>\n\n"
+        f"<b>Новая заявка на тест-драйв</b>\n\n"
         f"<b>Клиент:</b> {name}\n"
         f"<b>Телефон:</b> {phone}\n"
         f"<b>Модель:</b> {car_model}\n"
